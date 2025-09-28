@@ -1,0 +1,63 @@
+[09-28 15:26:40]Log start
+[09-28 15:26:40]Serial init start!
+[09-28 15:26:40]Serial close ok!
+[09-28 15:26:40]Serial init start!
+[09-28 15:26:40]Download driver ok!
+[09-28 15:26:40]uart_txm8c1200_set_driver:0x0
+[09-28 15:26:40]user uart set driver ok!
+[09-28 15:26:40]TXLink ready ok!
+[09-28 15:26:40]TXLink init ok!
+[09-28 15:26:40]Serial close ok!
+[09-28 15:26:40]load_debug_init_api chip id:1260
+[09-28 15:26:40]sys_info_init! 
+[09-28 15:26:40]AG_Init: 0x30a
+[09-28 15:26:40]AG_Init: 0x30b
+[09-28 15:26:40]AG_Init: 0x30f
+[09-28 15:26:40]AG_Init: 0x310
+[09-28 15:26:40]AG_Init: 0x311
+[09-28 15:26:40]AG_Init: 0x312
+[09-28 15:26:40]AG_Init: 0x100
+[09-28 15:26:40]InitMem: 0x0
+[09-28 15:26:40]Serial init start!
+[09-28 15:26:40]chip_init_api
+[09-28 15:26:40]TXLink chip init ok!
+[09-28 15:26:40]AG_Init: 0x201
+[09-28 15:26:40]AG_Init: 0x202
+[09-28 15:26:40]AG_Init: 0x203
+[09-28 15:26:40]AG_Init: 0x204
+[09-28 15:26:40]AG_Init: 0x205
+[09-28 15:26:40]AG_Init: 0x206
+[09-28 15:26:40]AG_Init: 0x207
+[09-28 15:26:40]AG_Init: 0x313
+[09-28 15:26:40]Serial init start!
+[09-28 15:26:40]uart_txm8c1200_check_dev_id:
+[09-28 15:26:40]uart_txm8c1200_check_crc_bin check failed 2:
+[09-28 15:26:40]uart_txm8c1200_check_dev_id ok:
+[09-28 15:26:40]EraseFlash: 0x0
+[09-28 15:26:40]TXLink chip erase ok!
+[09-28 15:26:40]AG_Init: 0x314
+[09-28 15:26:40]FlashLoad: 0x0
+[09-28 15:26:40]InitProgress: Loading...
+[09-28 15:26:40]WriteToFlash: 0xff000000
+[09-28 15:26:40]WriteToFlash: 0xff00001e
+[09-28 15:26:41]WriteToFlash: 0xff00081e
+[09-28 15:26:41]WriteToFlash: 0xff00101e
+[09-28 15:26:42]WriteToFlash: 0xff00181e
+[09-28 15:26:43]WriteToFlash: 0xff00201e
+[09-28 15:26:43]WriteToFlash: 0xff00281e
+[09-28 15:26:43]InitProgress: Verifying...
+[09-28 15:26:43]VerifyFlash nAdr: 0xff000000
+[09-28 15:26:43]VerifyFlash nAdr: 0xff00001e
+[09-28 15:26:43]VerifyFlash nAdr: 0xff00081e
+[09-28 15:26:43]VerifyFlash nAdr: 0xff00101e
+[09-28 15:26:43]VerifyFlash nAdr: 0xff00181e
+[09-28 15:26:43]VerifyFlash nAdr: 0xff00201e
+[09-28 15:26:43]VerifyFlash nAdr: 0xff00281e
+[09-28 15:26:44]chip_reset_api
+[09-28 15:26:44]Serial close ok!
+[09-28 15:26:44]AG_Init: 0x40c
+[09-28 15:26:44]CloseAllDlg: 0x0
+[09-28 15:26:44]StopTarget: 0x0
+[09-28 15:26:44]FreeCache: 0x0
+[09-28 15:26:44]StopTarget: 0x0
+[09-28 15:26:44]FreeCache: 0x0
